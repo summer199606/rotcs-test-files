@@ -6,9 +6,9 @@
   "total_records": 2,
   "files": [
     {
-      "filename": "part-0001.parquet",
+      "filename": "part-0004.parquet",
       "records": 1,
-      "sha256": "f50a0944353b781a451609e896abd8bf6c2b71f70c81599100c78122a486e967",
+      "sha256": "f50a0944353b781a451609e896abd8bf6c2b71f70c81599100c78122a486e96a",
       "size_bytes": 4961
     },
     {

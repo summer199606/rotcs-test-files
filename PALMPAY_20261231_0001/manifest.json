@@ -1,0 +1,15 @@
+{
+  "manifest_version": "1.0",
+  "batch_id": "PALMPAY_20261231_0001",
+  "provider_id": "palmpay",
+  "file_count": 1,
+  "total_records": 3,
+  "files": [
+    {
+      "filename": "part-0001.parquet.pgp",
+      "records": 3,
+      "sha256": "e1d0d50b62338eaff901099a054baeb8f5ea65756566defe39c568605fa780d4",
+      "size_bytes": 2412
+    }
+  ]
+}
